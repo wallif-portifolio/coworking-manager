@@ -46,6 +46,10 @@ src/
 data/           arquivos JSON de dados
 ```
 
+## Créditos
+
+Wallif Ruan Sales Feitoza.
+
 ## Licença
 
-MIT.
+MIT — veja [LICENSE](LICENSE).
